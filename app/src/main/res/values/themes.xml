@@ -1,0 +1,4 @@
+<!-- Made with claudOct by 1982/Hexcode -->
+<resources>
+    <style name="Theme.App" parent="android:Theme.Material.NoActionBar" />
+</resources>
